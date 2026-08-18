@@ -1,0 +1,11 @@
+{
+  "name": "site — PHP template preview",
+  "install": "sudo apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends php-cli && php -l site && php .cursor/dev/smoke.php",
+  "terminals": [
+    {
+      "name": "preview-server",
+      "command": "php -S 0.0.0.0:8000 .cursor/dev/router.php"
+    }
+  ],
+  "ports": [8000]
+}
